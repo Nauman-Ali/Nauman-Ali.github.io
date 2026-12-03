@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nauman bin Ali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: an academic's home page, confident and calm
+   IDEA a transit line through the software lifecycle, each research theme a stop from intent to operation
+   PICTURE the research line drawn large across a mint field, stations named, themes numbered on it
+   COLOUR black and white with one field of mint #b8f5d0; night: black ground, mint as ink
+   TYPE Space Grotesk 700 for display, Inter for text
+   LAYOUT laptop: name and role across the top, the line beneath full width, key figures in a row; phone: stacked, line turns vertical */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#4a4a4a,#b5b5b5);--mint:light-dark(#b8f5d0,#173d2a);--mintInk:light-dark(#0b0b0b,#b8f5d0);--rule:light-dark(#e3e3e3,#2a2a2a);--panel:light-dark(#f6f6f4,#151515)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1aa35a;outline-offset:2px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:20px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 12px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 10px;border-radius:6px;font-size:15px;color:var(--mute)}
+.links a:hover{background:var(--panel);color:var(--ink)}
+.hero{background:var(--mint);color:var(--mintInk);padding-bottom:0}
+.hero h1{font-size:clamp(44px,7vw,88px)}
+.role{font-size:clamp(18px,2vw,22px);margin:14px 0 6px;font-weight:500}
+.lead{max-width:62ch;font-size:17px;margin-top:14px}
+.top{display:grid;grid-template-columns:200px minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;border-radius:6px;display:block;box-shadow:0 0 0 1px color-mix(in srgb,var(--mintInk) 30%,transparent)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:color-mix(in srgb,var(--mintInk) 25%,transparent);border:1px solid color-mix(in srgb,var(--mintInk) 25%,transparent)}
+.figs div{background:var(--mint);padding:14px 16px}
+.figs strong{display:block;font:700 clamp(28px,3.4vw,38px)/1 "Space Grotesk",sans-serif}
+.figs span{font-size:14px}
+.fig{position:relative;height:300px;margin-top:28px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:600 14px Inter,sans-serif;fill:var(--mintInk)}
+.fig .sm{font-weight:400;font-size:13px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--mintInk);text-decoration:none;font-weight:600;font-size:15px}
+.btn.solid{background:var(--mintInk);color:var(--mint)}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.theme{border-top:2px solid var(--ink);padding-top:14px}
+.theme .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mint);color:var(--mintInk);font:700 15px "Space Grotesk",sans-serif;margin-bottom:10px}
+.theme p{color:var(--mute);font-size:15.5px;margin-top:8px}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:4px;background:var(--panel);margin:2px 4px 0 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.alt{background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:8px 10px 8px 0;border-bottom:1px solid var(--ink)}
+td{padding:10px 10px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.y,td.a{white-space:nowrap}
+td.a{text-align:right;font-variant-numeric:tabular-nums}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.list .y{font-weight:600;font-variant-numeric:tabular-nums}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.people h3{margin-bottom:8px}
+.chart{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));align-items:end;gap:4px;height:150px;margin:8px 0 6px}
+.col{display:flex;flex-direction:column-reverse;height:100%}
+.col i{display:block}
+.J{background:var(--ink)}.C{background:#1aa35a}.W{background:light-dark(#9ad9b4,#2f6b4a)}.O{background:light-dark(#c9c9c9,#555)}
+.yrs{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mute);text-align:center}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:10px 0 18px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.tools button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools input{flex:1 1 220px;min-height:40px;font-size:16px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.pubs .c{font:600 13px Inter,sans-serif;color:var(--mute);padding-top:3px}
+.pubs .t{font-weight:600}
+.pubs .m{color:var(--mute);font-size:15px}
+.pubs .award{display:inline-block;font-size:13px;background:var(--mint);color:var(--mintInk);border-radius:4px;padding:0 6px;margin-left:4px}
+.count{font-size:14px;color:var(--mute)}
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px}
+footer a{color:var(--bg)}
+footer .note{font-size:13px;opacity:.75;margin-top:24px}
+@media(max-width:900px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:160px minmax(0,1fr)}.figs{grid-column:1/-1}}
+@media(max-width:520px){.top{grid-template-columns:minmax(0,1fr)}.photo{width:150px}}
+@media(max-width:700px){.split,.people,footer .wrap{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:600px){.themes{grid-template-columns:minmax(0,1fr)}.fig{height:560px}table{font-size:13px}th,td{padding:6px 6px 6px 0}.chart,.yrs{gap:2px}.yrs span:nth-child(even){visibility:hidden}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tok{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Nauman bin Ali</b><div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#impact">Impact</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band hero"><div class="wrap">
+ <div class="top">
+  <img class="photo" src="data:image/webp;base64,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" alt="Portrait of Nauman bin Ali" width="229" height="400">
+  <div>
+   <h1>Nauman bin Ali</h1>
+   <p class="role">Professor of Software Engineering, Blekinge Institute of Technology (BTH), Sweden</p>
+   <p class="lead">I study how software organizations can keep control of quality as AI takes over a growing share of development, and as AI-enabled systems keep changing after release. My research is applied and empirical, and done together with companies such as Ericsson, Axis Communications and TestScouts in the Software Engineering Research Lab (SERL) Sweden.</p>
+   <div class="cta"><a class="btn solid" href="#research">Current research</a><a class="btn" target="_blank" rel="noopener" href="https://scholar.google.se/citations?user=FssYiOkAAAAJ&amp;hl=en">Google Scholar</a><a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/naumanali">LinkedIn</a><a class="btn" href="#contact">Contact</a></div>
+  </div>
+  <div class="figs" aria-label="Key figures">
+   <div><strong>3,166</strong><span>citations, Google Scholar</span></div>
+   <div><strong>23</strong><span>h-index</span></div>
+   <div><strong>60+</strong><span>peer-reviewed publications</span></div>
+   <div><strong>7</strong><span>PhD students in progress</span></div>
+  </div>
+ </div>
+ <div class="fig" id="line" role="img" aria-label="My research themes placed along the software lifecycle, from developer intent to systems in operation"><svg id="lineSvg"></svg></div>
+</div></header>
+
+<section class="band" id="research"><div class="wrap">
+ <h2>Six research themes along one line</h2>
+ <p class="lead" style="margin:-6px 0 28px;color:var(--mute)">The themes follow software from developer intent, through code review, specifications and tests, to evidence from operation, with people kept in control at every step.</p>
+ <div class="themes" id="themes"></div>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+ <h2>Funded projects</h2>
+ <div class="scroll"><table>
+  <thead><tr><th>Period</th><th>Project</th><th>Funder and role</th><th style="text-align:right">Budget</th></tr></thead>
+  <tbody id="grants"></tbody>
+ </table></div>
+ <p class="count" style="margin-top:12px">Partners over the years include Ericsson, Axis Communications, TestScouts, Sony Mobile, Qvantel, Alstom and Softhouse, with Lund University as the main academic partner.</p>
+</div></section>
+
+<section class="band" id="impact"><div class="wrap split">
+ <div>
+  <h2>Impact in industry</h2>
+  <ul class="list">
+   <li><span class="y">Ericsson</span><span>Machine learning support for early identification of invalid bug reports was adopted and is now maintained and developed further by the company.</span></li>
+   <li><span class="y">Ericsson</span><span>Simulation-assisted value stream mapping was used in practice beyond the research collaboration.</span></li>
+   <li><span class="y">Standards</span><span>Co-author of the ACM SIGSOFT Empirical Standards for Software Engineering Research (2020).</span></li>
+   <li><span class="y">Teaching</span><span>Co-editor of the <i>Handbook on Teaching Empirical Software Engineering</i> (Springer, 2024).</span></li>
+  </ul>
+ </div>
+ <div>
+  <h2>Recognition</h2>
+  <ul class="list" id="awards"></ul>
+ </div>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+ <h2>Publications</h2>
+ <div class="key"><span><i class="J"></i>Journal</span><span><i class="C"></i>Conference</span><span><i class="W"></i>Workshop</span><span><i class="O"></i>Book, report or thesis</span></div>
+ <div class="chart" id="chart" aria-label="Publications per year, 2010 to 2026"></div>
+ <div class="yrs" id="yrs"></div>
+ <div class="tools" style="margin-top:26px" role="group" aria-label="Filter publications">
+  <span id="filters"></span>
+  <input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications">
+ </div>
+ <p class="count" id="count"></p>
+ <ol class="pubs" id="pubs"></ol>
+</div></section>
+
+<section class="band" id="people"><div class="wrap">
+ <h2>Supervision and service</h2>
+ <div class="people">
+  <div>
+   <h3>PhD students</h3>
+   <ul class="list" id="students"></ul>
+   <p class="count" style="margin-top:12px">Openings for PhD students and postdocs are announced on the <a target="_blank" rel="noopener" href="https://www.bth.se/english/about-bth/work-at-bth/vacancies">BTH vacancies page</a>.</p>
+  </div>
+  <div>
+   <h3>Service to the community</h3>
+   <ul class="list" id="service"></ul>
+   <h3 style="margin-top:28px">Career</h3>
+   <ul class="list" id="career"></ul>
+  </div>
+ </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+ <div>
+  <h2>Get in touch</h2>
+  <p>I am glad to hear from companies with a quality problem worth studying, and from students and researchers interested in AI-assisted software engineering.</p>
+  <p style="font-size:20px;font-weight:600">nauman.ali@bth.se</p>
+ </div>
+ <div>
+  <p>Department of Software Engineering<br>Blekinge Institute of Technology<br>371 79 Karlskrona, Sweden</p>
+  <p><a target="_blank" rel="noopener" href="https://scholar.google.se/citations?user=FssYiOkAAAAJ&amp;hl=en">Google Scholar profile</a><br><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/naumanali">LinkedIn</a><br><a target="_blank" rel="noopener" href="https://www.bth.se/english/about-bth/work-at-bth/vacancies">Vacancies at BTH</a></p>
+  <p class="note">Citation figures from Google Scholar, November 2026.</p>
+ </div>
+</div></footer>
+
+<script>
+{
+const ME='N. Ali';
+const themes=[
+ {n:1,t:'Trustworthy AI-assisted development',d:'Traceability, verification and reproducibility of code changes made with LLMs and agents, and verification of the agentic tools themselves.',p:['ELLIIT PhD project, 2026–']},
+ {n:2,t:'Human oversight of AI coding agents',d:'Extracting developer intent from developer–agent conversations and turning it into readable specifications and acceptance tests that act as deterministic guardrails.',p:['i2T, ELLIIT, 2027–2031','Ericsson']},
+ {n:3,t:'Alignment drift in AI-enabled systems',d:'Indicators that show when an autonomous system drifts from what its stakeholders intended, and ways to build human review of them into CI/CD.',p:['HUMOND, ELLIIT, 2027–2031','Lund University']},
+ {n:4,t:'GenAI and NLP for code review',d:'Mining reviewer feedback to find the quality issues that keep recurring, and using GenAI to turn them into preventive action.',p:['Ericsson','Software Quality Journal 2025']},
+ {n:5,t:'GenAI and ML for defects and test analytics',d:'Early identification of invalid bug reports, test selection and prioritization, flaky tests and reusable test analytics.',p:['GIST, Knowledge Foundation','Ericsson, Axis, TestScouts']},
+ {n:6,t:'GenAI adoption and impact on teams',d:'What holds back effective use of GenAI, and what AI-native and agentic development does to teams, their workload and their skills.',p:['UTAUT-based instrument','Industrial case studies']}
+];
+const stops=[
+ {s:'Intent',k:[2]},{s:'Specification',k:[2,1]},{s:'Code change',k:[1]},{s:'Review',k:[4]},{s:'Tests',k:[2,5]},{s:'Defects',k:[5]},{s:'Operation',k:[3]},{s:'Teams',k:[6]}
+];
+const grants=[
+ ['2027–2031','Intent to Tests (i2T): human oversight and deterministic guardrails for AI coding agents','ELLIIT, PI','5 MSEK'],
+ ['2027–2031','HUMOND: human-centred monitoring of alignment drift in autonomous cyber-physical systems','ELLIIT, co-PI','5 MSEK'],
+ ['2023–2027','GIST: gaining actionable insights from software testing','Knowledge Foundation, PI','10.3 MSEK'],
+ ['2021–2026','QASE: quality assurance in continuous software engineering','ELLIIT, PI','10 MSEK'],
+ ['2019–2021','ViTS: visualization of test data for decision support','Knowledge Foundation, PI','4.38 MSEK'],
+ ['2016–2020','Efficient and effective testing (ELLIIT-P04)','ELLIIT, PI','10 MSEK'],
+ ['2015–2018','EASE: regression testing theme','Vinnova, BTH theme leader','']
+];
+const awards=[
+ ['2025','JSS paper on innovation measurement (2013) listed among the most cited software engineering papers of 2013–2023'],
+ ['2025','Visiting fellow grant, University of Jyväskylä, Finland'],
+ ['2023','Best paper award, Software Quality Days (SWQD)'],
+ ['2021','Among the top 20 early-career software engineering researchers, JSS bibliometric ranking 2013–2020'],
+ ['2014','Best short paper award, ESEM'],
+ ['2014','Best paper award, ECSEE']
+];
+const students=[
+ ['Ongoing','Vo Sang, trustworthy AI-assisted software development (main supervisor)'],
+ ['Ongoing','Umar Iftikhar, GenAI and NLP for code review (main supervisor)'],
+ ['Ongoing','Oscar Johansson, GenAI adoption in software engineering (main supervisor)'],
+ ['Ongoing','Oliver Ljung, flaky tests (main supervisor)'],
+ ['Ongoing','Syed Muhammad Kashif, team-level impact of AI-native development (co-supervisor)'],
+ ['Ongoing','Mario Simaremare, GenAI in software product development (co-supervisor)'],
+ ['Ongoing','Shailesh Pratap Singh, IoT network architecture (co-supervisor)'],
+ ['2025','Muhammad Laiq, PhD, ML for defect management (main supervisor)'],
+ ['2025','Huynh Khanh Vi Tran, PhD, test artifact quality (main supervisor)'],
+ ['2021','Mohsin Irshad, PhD (co-supervisor)']
+];
+const service=[
+ ['2025–','Editorial board, e-Informatica Software Engineering Journal'],
+ ['2024–','Review committee, ACM TOSEM'],
+ ['2020–','BTH representative, International Software Engineering Research Network (ISERN)'],
+ ['2027','Programme committee, FSE Industry track; earlier ICSME Industry, ESEM, EASE, PROFES'],
+ ['2025–26','Grant reviewer, Swiss National Science Foundation and Research Council of Norway']
+];
+const career=[
+ ['2025–','Professor of Software Engineering, BTH'],
+ ['2020','Docent in Software Engineering'],
+ ['2017–2025','Senior Lecturer, BTH'],
+ ['2015','PhD in Software Engineering, BTH (Licentiate 2013)'],
+ ['2014','Guest researcher, Fraunhofer IESE, Germany'],
+ ['2004–2008','Software engineer and consultant in industry']
+];
+const P=[
+['J30',2026,'J','A. Hrusto, N. Ali, E. Engström, Y. Wang','Monitoring data for anomaly detection in cloud-based systems: a systematic mapping study','ACM Transactions on Software Engineering and Methodology'],
+['J29',2025,'J','U. Iftikhar, N. Ali, J. Börstler, O. Kopp','Supporting the identification of prevalent quality issues in code changes by analyzing reviewers’ feedback','Software Quality Journal'],
+['J28',2025,'J','M. Laiq, N. Ali, J. Börstler, E. Engström','A comparative analysis of ML techniques for bug report classification','Journal of Systems and Software'],
+['J27',2025,'J','H.K.V. Tran, N. Ali, M. Unterkalmsteiner, J. Börstler','A proposal and assessment of an improved heuristic for the Eager Test smell detection','Journal of Systems and Software'],
+['J26',2025,'J','H.K.V. Tran, N. Ali, M. Unterkalmsteiner, J. Börstler, P. Chatzipetrou','Quality attributes of test cases and test suites: importance and challenges from practitioners’ perspectives','Software Quality Journal'],
+['J25',2024,'J','M. Laiq, N. Ali, J. Börstler, E. Engström','Industrial adoption of machine learning techniques for early identification of invalid bug reports','Empirical Software Engineering'],
+['J24',2024,'J','J. Börstler, N. Ali, K. Petersen, E. Engström','Acceptance behavior theories and models in software engineering: a mapping study','Information and Software Technology'],
+['J23',2024,'J','S. Rico, N. Ali, E. Engström, M. Höst','Experiences from conducting rapid reviews in collaboration with practitioners: two industrial cases','Information and Software Technology'],
+['J22',2024,'J','U. Iftikhar, N. Ali, J. Börstler, M. Usman','A tertiary study on links between source code metrics and external quality attributes','Information and Software Technology 165'],
+['J21',2023,'J','M. Usman, N. Ali, C. Wohlin','A quality assessment instrument for systematic literature reviews in software engineering','e-Informatica Software Engineering Journal 17(1)'],
+['J20',2023,'J','E. Bjarnason, P. Åberg, N. Ali','Software selection in large-scale software engineering: a model and criteria based on interactive rapid reviews','Empirical Software Engineering 28(2)'],
+['J19',2023,'J','J. Börstler, N. Ali, K. Petersen','Double-counting in software engineering tertiary studies: an overlooked threat to validity','Information and Software Technology 158'],
+['J18',2023,'J','M. Laiq, N. Ali, J. Börstler, E. Engström','A data-driven approach for understanding invalid bug reports: an industrial case study','Information and Software Technology 164'],
+['J17',2023,'J','J. Börstler, N. Ali, M. Svensson, K. Petersen','Investigating acceptance behavior in software engineering: theoretical perspectives','Journal of Systems and Software 198'],
+['J16',2022,'J','N. Ali, B. Tanveer','A comparison of citation sources for reference and citation-based search in systematic literature reviews','e-Informatica Software Engineering Journal 16(1)'],
+['J15',2022,'J','H.K.V. Tran, J. Börstler, N. Ali, M. Unterkalmsteiner','How good are my search strings? Reflections on using an existing review as a quasi-gold standard','e-Informatica Software Engineering Journal 16(1)'],
+['J14',2022,'J','S.P. Singh, N. Ali, L. Lundberg','Smart and adaptive architecture for a dedicated Internet of Things network comprised of diverse entities: a proposal and evaluation','Sensors 22(8)'],
+['J13',2021,'J','K. Petersen, N. Ali','An analysis of top author citations in software engineering and a comparison with other fields','Scientometrics'],
+['J12',2021,'J','H.K.V. Tran, M. Unterkalmsteiner, J. Börstler, N. Ali','Assessing test artifact quality: a tertiary study','Information and Software Technology'],
+['J11',2019,'J','E. Mendes, N. Ali, S. Counsell, M.T. Baldassarre','Introduction to the special issue on evaluation and assessment in software engineering','Journal of Systems and Software 151'],
+['J10',2019,'J','N. Ali, M. Usman','A critical appraisal tool for systematic literature reviews in software engineering','Information and Software Technology 112'],
+['J9',2019,'J','B. Tanveer, A.M. Vollmer, S. Braun, N. Ali','An evaluation of effort estimation supported by change impact analysis in agile software development','Journal of Software: Evolution and Process 31(5)'],
+['J8',2019,'J','N. Ali, E. Engström, M. Taromirad, M.R. Mousavi, N.M. Minhas, D. Helgesson, S. Kunze, M. Varshosaz','On the search for industry-relevant regression testing research','Empirical Software Engineering 24(4)'],
+['J7',2018,'J','R. Jabbari, N. Ali, K. Petersen, B. Tanveer','Towards a benefits dependency network for DevOps based on a systematic literature review','Journal of Software: Evolution and Process 30(11)'],
+['J6',2018,'J','N. Ali, M. Usman','Reliability of search in systematic reviews: towards a quality assessment framework for the automated-search strategy','Information and Software Technology 99'],
+['J5',2017,'J','E. Engström, K. Petersen, N. Ali, E. Bjarnason','SERP-test: a taxonomy for supporting industry–academia communication','Software Quality Journal 25(4)'],
+['J4',2016,'J','N. Ali, K. Petersen, K. Schneider','FLOW-assisted value stream mapping in large-scale software product development','Journal of Systems and Software 111'],
+['J3',2015,'J','N. Ali, K. Petersen, B.B.N. de França','Evaluation of simulation-assisted value stream mapping for software product development: two industrial cases','Information and Software Technology 68'],
+['J2',2014,'J','N. Ali, K. Petersen, C. Wohlin','A systematic literature review on the industrial use of software process simulation','Journal of Systems and Software 97'],
+['J1',2013,'J','H. Edison, N. Ali, R. Torkar','Towards innovation measurement in the software industry','Journal of Systems and Software 86(5)'],
+['C18',2026,'C','O. Johansson, J. Börstler, N. Ali','GenAI in software engineering: the role of technology acceptance models','EASE 2026'],
+['C17',2025,'C','M. Laiq, N. Ali, J. Börstler, E. Engström','Software analytics for software engineering: a tertiary review','SEAA 2025'],
+['C16',2025,'C','A.F. Pereira, M. Kalinowski, M.T. Baldassarre, J. Börstler, N. Ali, D. Mendez','Towards lean research inception: assessing practical relevance of formulated research problems','EASE 2025'],
+['C15',2025,'C','H. Edison, N. Ali','Another systematic review? A critical analysis of systematic literature reviews on agile effort and cost estimation','ESEM 2025'],
+['C14',2023,'C','U. Iftikhar, J. Börstler, N. Ali','On potential improvements in the analysis of the evolution of themes in code review comments','SEAA 2023'],
+['C13',2023,'C','U. Iftikhar, N. Ali, J. Börstler, M. Usman','A catalog of source code metrics: a tertiary study','SWQD 2023','Best paper award'],
+['C12',2022,'C','M. Laiq, N. Ali, J. Börstler, E. Engström','Early identification of invalid bug reports in industrial settings: a case study','PROFES 2022'],
+['C11',2020,'C','N. Ali, H. Edison, R. Torkar','The impact of a proposal for innovation measurement in the software industry','ESEM 2020'],
+['C10',2020,'C','E. Bennin, N. Ali, J. Börstler, X. Yu','Revisiting the impact of concept drift on just-in-time quality assurance','QRS 2020'],
+['C9',2019,'C','H.K.V. Tran, N. Ali, J. Börstler, M. Unterkalmsteiner','Test-case quality: understanding practitioners’ perspectives','PROFES 2019'],
+['C8',2019,'C','S.P. Singh, N. Ali, L. Lundberg, J. Sidorova','From traditional to next generation AAA: a reference architecture for a dedicated IoT network','Convergent Cognitive Information Technologies 2019'],
+['C7',2018,'C','J.S. Molléri, N. Ali, K. Petersen, N.M. Minhas, P. Chatzipetrou','Teaching students critical appraisal of scientific literature using checklists','ECSEE 2018'],
+['C6',2016,'C','N. Ali','Is effectiveness sufficient to choose an intervention? Considering the required investment in empirical research','ESEM 2016'],
+['C5',2014,'C','N. Ali, K. Petersen','Evaluating strategies for study selection in secondary studies','ESEM 2014','Best short paper award'],
+['C4',2014,'C','N. Ali, M. Unterkalmsteiner','Use and evaluation of simulation for software process education: a case study','ECSEE 2014','Best paper award'],
+['C3',2012,'C','N. Ali, K. Petersen','A consolidated process for software process simulation: state of the art and industry experience','SEAA 2012','Best paper runner-up'],
+['C2',2012,'C','N. Ali, K. Petersen, M.V. Mäntylä','Testing highly complex system of systems: an industrial case study','ESEM 2012'],
+['C1',2011,'C','K. Petersen, N. Ali','Identifying strategies for study selection in systematic reviews and maps','ESEM 2011'],
+['W8',2026,'W','A.F. Pereira, M.T. Baldassarre, D. Mendez, J. Börstler, N. Ali, R. Mohanani, D. Smite, S. Biffl, R. Heldal, D. Falessi, D. Graziotin, M. Kalinowski','Attributes to support the formulation of practically relevant research problems in software engineering','WSESE @ ICSE 2026'],
+['W7',2025,'W','N. Ali, J. Börstler','On the relevance of paper-type information in systematic mapping studies in software engineering','WSESE @ ICSE 2025'],
+['W6',2024,'W','K. Petersen, J. Börstler, N. Ali, E. Engström','Revisiting the construct and assessment of industrial relevance in software engineering research','WSESE @ ICSE 2024'],
+['W5',2024,'W','M. Unterkalmsteiner, D. Badampudi, R. Britto, N. Ali','Help me to understand this commit! A vision for contextualized code reviews','IDE Workshop @ ICSE 2024'],
+['W4',2018,'W','J. Josyula, S. Panamgipalli, M. Usman, R. Britto, N. Ali','Software practitioners’ information needs and sources: a survey study','APSEC Workshops 2018'],
+['W3',2017,'W','N.M. Minhas, K. Petersen, N. Ali, K. Wnuk','Regression testing goals: view of practitioners and researchers','APSEC Workshops 2017'],
+['W2',2016,'W','R. Jabbari, N. Ali, K. Petersen, B. Tanveer','What is DevOps? A systematic mapping study on definitions and practices','XP 2016 Workshops'],
+['W1',2015,'W','K. Petersen, N. Ali','Operationalizing the requirements selection process with study selection procedures from systematic literature reviews','RePriCo @ REFSQ 2015'],
+['B2',2024,'O','D. Mendez, P. Avgeriou, M. Kalinowski, N. Ali (eds.)','Handbook on Teaching Empirical Software Engineering','Springer, with three co-authored chapters'],
+['B1',2020,'O','B.B.N. de França, N. Ali','The role of simulation-based studies in software engineering research','Contemporary Empirical Methods in Software Engineering, Springer'],
+['T4',2023,'O','S. Rico, M. Höst, E. Engström, N. Ali','Industry collaboration in software engineering PhD education: challenges and strategies','Chapter in doctoral thesis, Lund University'],
+['T3',2021,'O','R. Jabbari, N. Ali, K. Petersen','A value-driven approach for software process improvement: VADA-SPI, a solution proposal','Technical report'],
+['T2',2020,'O','P. Ralph, N. Ali, S. Baltes, et al.','Empirical standards for software engineering research','arXiv:2010.03525'],
+['T1',2020,'O','S. Rico, N. Ali, E. Engström, M. Höst','Guidelines for conducting interactive rapid reviews in software engineering: from a focus on technology transfer to knowledge exchange','Technical report, Lund University'],
+['M3',2015,'O','N. Ali','Operationalization of lean thinking through value stream mapping with simulation and FLOW','PhD thesis, Blekinge Institute of Technology'],
+['M2',2013,'O','N. Ali','Towards guidelines for conducting software process simulation in the industry','Licentiate thesis, Blekinge Institute of Technology'],
+['M1',2010,'O','N. Ali, H. Edison','Towards innovation measurement in the software industry','Master’s thesis, Blekinge Institute of Technology']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+$('themes').innerHTML=themes.map(t=>`<article class="theme"><span class="n">${t.n}</span><h3>${esc(t.t)}</h3><p>${esc(t.d)}</p>${t.p.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</article>`).join('');
+$('grants').innerHTML=grants.map(g=>`<tr><td class="y">${g[0]}</td><td>${esc(g[1])}</td><td>${esc(g[2])}</td><td class="a">${g[3]}</td></tr>`).join('');
+const li=a=>a.map(r=>`<li><span class="y">${esc(r[0])}</span><span>${esc(r[1])}</span></li>`).join('');
+$('awards').innerHTML=li(awards);$('students').innerHTML=li(students);$('service').innerHTML=li(service);$('career').innerHTML=li(career);
+
+const nPeer=P.filter(p=>'JCW'.includes(p[2])).length;
+document.querySelector('.figs div:nth-child(3) strong').textContent=nPeer;
+
+const years=[];for(let y=2010;y<=2026;y++)years.push(y);
+const max=Math.max(...years.map(y=>P.filter(p=>p[1]===y).length));
+$('chart').innerHTML=years.map(y=>{const r=P.filter(p=>p[1]===y);const seg=['J','C','W','O'].map(k=>{const n=r.filter(p=>p[2]===k).length;return n?`<i class="${k}" style="height:${n/max*100}%"></i>`:''}).join('');return `<div class="col" title="${y}: ${r.length}">${seg}</div>`}).join('');
+$('yrs').innerHTML=years.map(y=>`<span>${String(y).slice(2)}</span>`).join('');
+
+const types=[['all','All'],['J','Journal'],['C','Conference'],['W','Workshop'],['O','Books, reports, theses']];
+let cur='all';
+$('filters').innerHTML=types.map(t=>`<button type="button" data-k="${t[0]}" aria-pressed="${t[0]==='all'}">${t[1]}</button>`).join(' ');
+const render=()=>{
+ const q=$('q').value.trim().toLowerCase();
+ const rows=P.filter(p=>(cur==='all'||p[2]===cur)&&(!q||(p[3]+' '+p[4]+' '+p[5]).toLowerCase().includes(q))).sort((a,b)=>b[1]-a[1]);
+ $('count').textContent=`${rows.length} of ${P.length} items`;
+ $('pubs').innerHTML=rows.map(p=>`<li><span class="c">${p[1]}</span><div><div class="t">${esc(p[4])}</div><div>${esc(p[3]).replace(ME,'<b>'+ME+'</b>')}</div><div class="m">${esc(p[5])}${p[6]?`<span class="award">${esc(p[6])}</span>`:''}</div></div></li>`).join('')||'<li><span></span><span>No publications match.</span></li>';
+};
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;$('filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('q').addEventListener('input',render);
+render();
+
+const svg=$('lineSvg'),box=$('line');
+const drawLine=()=>{
+ const W=box.clientWidth,H=box.clientHeight,vert=W<520,n=stops.length;
+ const ink='var(--mintInk)';let s='';
+ if(!vert){
+  const L=40,R=W-40,y=H*0.42,step=(R-L)/(n-1);
+  s+=`<line x1="${L-30}" y1="${y}" x2="${R+30}" y2="${y}" stroke="${ink}" stroke-width="10" stroke-linecap="round"/>`;
+  s+=`<circle class="tok" r="7" fill="var(--mint)" stroke="${ink}" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" path="M${L} ${y} H${R}"/></circle>`;
+  stops.forEach((p,i)=>{const x=L+i*step;
+   s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--bg)" stroke="${ink}" stroke-width="4"/>`;
+   s+=`<text x="${x}" y="${y-30}" text-anchor="middle">${p.s}</text>`;
+   p.k.forEach((k,j)=>{const cy=y+40+j*34;s+=`<line x1="${x}" y1="${y+14}" x2="${x}" y2="${cy-13}" stroke="${ink}" stroke-width="1.5"/><circle cx="${x}" cy="${cy}" r="13" fill="${ink}"/><text x="${x}" y="${cy+5}" text-anchor="middle" style="fill:var(--mint)">${k}</text>`});
+  });
+  s+=`<text class="sm" x="${L-30}" y="${H-12}">Numbers mark the research themes below</text>`;
+ }else{
+  const T=24,B=H-30,x=46,step=(B-T)/(n-1);
+  s+=`<line x1="${x}" y1="${T-10}" x2="${x}" y2="${B+10}" stroke="${ink}" stroke-width="10" stroke-linecap="round"/>`;
+  stops.forEach((p,i)=>{const y=T+i*step;
+   s+=`<circle cx="${x}" cy="${y}" r="12" fill="var(--bg)" stroke="${ink}" stroke-width="4"/><text x="${x+26}" y="${y+5}">${p.s}</text>`;
+   p.k.forEach((k,j)=>{const cx=W-28-j*34;s+=`<circle cx="${cx}" cy="${y}" r="13" fill="${ink}"/><text x="${cx}" y="${y+5}" text-anchor="middle" style="fill:var(--mint)">${k}</text>`});
+  });
+ }
+ svg.innerHTML=s;
+};
+const lineObs=new ResizeObserver(drawLine);lineObs.observe(box);
+}
+</script>
+</body>
+</html>
